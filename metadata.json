@@ -1,0 +1,11 @@
+{
+  "name": "BUSINESS AO",
+  "description": "Marketplace Global Premium para Angola e o Mundo. Um ecossistema de e-commerce de luxo, dropshipping, dashboard de vendedor e assistente inteligente de IA adaptado ao mercado angolano em Kwanzas (AOA).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
